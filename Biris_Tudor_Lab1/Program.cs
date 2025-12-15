@@ -25,5 +25,9 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
 
+app.MapControllerRoute(
+    name: "salut",
+    pattern: "{controller=BunVenit}/{action=Index}/{nume?}")
+    .WithStaticAssets();
 
 app.Run();
